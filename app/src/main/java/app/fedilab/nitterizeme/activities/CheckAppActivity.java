@@ -297,7 +297,7 @@ public class CheckAppActivity extends AppCompatActivity {
         for (String domain : domains) {
             if (Arrays.asList(twitter_domains).contains(domain)) {
                 AppInfo appInfo = new AppInfo();
-                appInfo.setTitle("Twitter");
+                appInfo.setTitle("Twitter/X");
                 appInfos.add(appInfo);
             } else if (Arrays.asList(youtube_domains).contains(domain)) {
                 AppInfo appInfo = new AppInfo();
